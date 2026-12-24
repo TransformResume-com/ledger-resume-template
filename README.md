@@ -10,6 +10,14 @@
 
 A one-page A4 resume for MBA graduates and career switchers applying to product, consulting, finance and general management roles. Dates and places sit in a narrow left column while organisations, roles and achievements fill the wide right column, so the page scans along two clean lines. One sans typeface, a deep teal accent on section labels, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for MBA graduates and career switchers applying to product, consulting, finance and general management roles.
+
+## Keywords
+
+Ledger resume template, Ledger resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
