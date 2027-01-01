@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ledger-resume-template?ref=github)
 
-![Ledger Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a285b8-b1c0-705f-b759-87cf55d55115/1797542359956.webp)
+![Ledger Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a285b8-b1c0-705f-b759-87cf55d55115/1798812433737.webp)
 
 [Download the sample PDF](ledger-resume-template.pdf)
 
